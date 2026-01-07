@@ -3,8 +3,8 @@
 This was only reproducible in certain Windows environment with Microsoft Edge v142.
 
 1.	Download node (standalone or install)
-2.	Download http-server-project.zip, unzip it
-3.	Run node http-server-project/server.js
+2.	Clone repo
+3.	Run "node http-server-project/server.js"
 4.	Go to http://localhost:3000/
 5.	Code does the following: 
     *	When you go to /, it redirects you to test/index.html with HTTP 307
