@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>App with Service Worker</title>
+</head>
+<body>
+  <h1>App Page</h1>
+  <p>Service worker is being registered...</p>
+  
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/test/sw.js', { scope: '/test/' })
+          .then(registration => {
+            console.log('Service Worker registered with scope:', registration.scope);
+          })
+          .catch(err => {
+            console.error('Service Worker registration failed:', err);
+          });
+      });
+    } else {
+      console.log('Service Workers not supported');
+    }
+  </script>
+</body>
+</html>
