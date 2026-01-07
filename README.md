@@ -4,8 +4,8 @@ This was only reproducible in certain Windows environment with Microsoft Edge v1
 
 1.	Download node (standalone or install)
 2.	Clone repo
-3.	Run "node http-server-project/server.js"
-4.	Go to http://localhost:3000/
+3.	Run `node http-server-project/server.js`
+4.	In Edge, go to http://localhost:3000/
 5.	Code does the following: 
     *	When you go to /, it redirects you to test/index.html with HTTP 307
     *	When you go to index.html, it redirects you to test/app.html with HTTP 303
